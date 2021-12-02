@@ -1,4 +1,5 @@
 Width: 30 Length: 30
+; 3cm cube.
 M200 0.1
 G01 Z0.0000
 G01 X0.0000 Y0.0000
