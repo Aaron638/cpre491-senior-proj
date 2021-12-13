@@ -1,6 +1,6 @@
 [Info]
-datetime = '13-Dec-2021 11:19:46'
-gcodepath = 'testfiles/defect.gcode'
+datetime = '13-Dec-2021 11:49:02'
+gcodepath = 'testFiles/defect.gcode'
 width = '30'
 length = '30'
 numDefects = '0'
@@ -41,8 +41,8 @@ index = 4
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z0.0000'
 
@@ -4585,8 +4585,8 @@ index = 491
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z0.2000'
 
@@ -9129,8 +9129,8 @@ index = 978
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z0.4000'
 
@@ -13673,8 +13673,8 @@ index = 1465
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z0.6000'
 
@@ -18217,8 +18217,8 @@ index = 1952
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z0.8000'
 
@@ -22761,8 +22761,8 @@ index = 2439
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z1.0000'
 
@@ -27305,8 +27305,8 @@ index = 2926
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z1.2000'
 
@@ -31849,8 +31849,8 @@ index = 3413
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z1.4000'
 
@@ -36393,8 +36393,8 @@ index = 3900
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z1.6000'
 
@@ -40937,8 +40937,8 @@ index = 4387
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z1.8000'
 
@@ -45481,8 +45481,8 @@ index = 4874
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z2.0000'
 
@@ -50025,8 +50025,8 @@ index = 5361
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z2.2000'
 
@@ -54569,8 +54569,8 @@ index = 5848
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z2.4000'
 
@@ -59113,8 +59113,8 @@ index = 6335
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z2.6000'
 
@@ -63657,8 +63657,8 @@ index = 6822
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z2.8000'
 
@@ -68201,8 +68201,8 @@ index = 7309
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z3.0000'
 
@@ -72745,8 +72745,8 @@ index = 7796
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z3.2000'
 
@@ -77289,8 +77289,8 @@ index = 8283
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z3.4000'
 
@@ -81833,8 +81833,8 @@ index = 8770
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z3.6000'
 
@@ -86377,8 +86377,8 @@ index = 9257
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z3.8000'
 
@@ -90921,8 +90921,8 @@ index = 9744
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z4.0000'
 
@@ -95465,8 +95465,8 @@ index = 10231
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z4.2000'
 
@@ -100009,8 +100009,8 @@ index = 10718
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z4.4000'
 
@@ -104553,8 +104553,8 @@ index = 11205
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z4.6000'
 
@@ -109097,8 +109097,8 @@ index = 11692
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z4.8000'
 
@@ -113641,8 +113641,8 @@ index = 12179
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z5.0000'
 
@@ -118185,8 +118185,8 @@ index = 12666
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z5.2000'
 
@@ -122729,8 +122729,8 @@ index = 13153
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z5.4000'
 
@@ -127273,8 +127273,8 @@ index = 13640
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z5.6000'
 
@@ -131817,8 +131817,8 @@ index = 14127
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z5.8000'
 
@@ -136361,8 +136361,8 @@ index = 14614
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z6.0000'
 
@@ -140905,8 +140905,8 @@ index = 15101
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z6.2000'
 
@@ -145449,8 +145449,8 @@ index = 15588
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z6.4000'
 
@@ -149993,8 +149993,8 @@ index = 16075
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z6.6000'
 
@@ -154537,8 +154537,8 @@ index = 16562
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z6.8000'
 
@@ -159081,8 +159081,8 @@ index = 17049
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z7.0000'
 
@@ -163625,8 +163625,8 @@ index = 17536
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z7.2000'
 
@@ -168169,8 +168169,8 @@ index = 18023
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z7.4000'
 
@@ -172713,8 +172713,8 @@ index = 18510
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z7.6000'
 
@@ -177257,8 +177257,8 @@ index = 18997
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z7.8000'
 
@@ -181801,8 +181801,8 @@ index = 19484
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z8.0000'
 
@@ -186345,8 +186345,8 @@ index = 19971
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z8.2000'
 
@@ -190889,8 +190889,8 @@ index = 20458
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z8.4000'
 
@@ -195433,8 +195433,8 @@ index = 20945
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z8.6000'
 
@@ -199977,8 +199977,8 @@ index = 21432
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z8.8000'
 
@@ -204521,8 +204521,8 @@ index = 21919
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z9.0000'
 
@@ -209065,8 +209065,8 @@ index = 22406
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z9.2000'
 
@@ -213609,8 +213609,8 @@ index = 22893
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z9.4000'
 
@@ -218153,8 +218153,8 @@ index = 23380
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z9.6000'
 
@@ -222697,8 +222697,8 @@ index = 23867
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z9.8000'
 
@@ -227241,8 +227241,8 @@ index = 24354
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z10.0000'
 
@@ -231785,8 +231785,8 @@ index = 24841
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z10.2000'
 
@@ -236329,8 +236329,8 @@ index = 25328
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z10.4000'
 
@@ -240873,8 +240873,8 @@ index = 25815
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z10.6000'
 
@@ -245417,8 +245417,8 @@ index = 26302
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z10.8000'
 
@@ -249961,8 +249961,8 @@ index = 26789
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z11.0000'
 
@@ -254505,8 +254505,8 @@ index = 27276
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z11.2000'
 
@@ -259049,8 +259049,8 @@ index = 27763
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z11.4000'
 
@@ -263593,8 +263593,8 @@ index = 28250
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z11.6000'
 
@@ -268137,8 +268137,8 @@ index = 28737
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z11.8000'
 
@@ -272681,8 +272681,8 @@ index = 29224
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z12.0000'
 
@@ -277225,8 +277225,8 @@ index = 29711
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z12.2000'
 
@@ -281769,8 +281769,8 @@ index = 30198
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z12.4000'
 
@@ -286313,8 +286313,8 @@ index = 30685
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z12.6000'
 
@@ -290857,8 +290857,8 @@ index = 31172
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z12.8000'
 
@@ -295401,8 +295401,8 @@ index = 31659
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z13.0000'
 
@@ -299945,8 +299945,8 @@ index = 32146
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z13.2000'
 
@@ -304489,8 +304489,8 @@ index = 32633
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z13.4000'
 
@@ -309033,8 +309033,8 @@ index = 33120
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z13.6000'
 
@@ -313577,8 +313577,8 @@ index = 33607
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z13.8000'
 
@@ -318121,8 +318121,8 @@ index = 34094
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z14.0000'
 
@@ -322665,8 +322665,8 @@ index = 34581
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z14.2000'
 
@@ -327209,8 +327209,8 @@ index = 35068
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z14.4000'
 
@@ -331753,8 +331753,8 @@ index = 35555
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z14.6000'
 
@@ -336297,8 +336297,8 @@ index = 36042
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z14.8000'
 
@@ -340841,8 +340841,8 @@ index = 36529
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z15.0000'
 
@@ -345510,8 +345510,8 @@ index = 37026
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z15.2000'
 
@@ -350119,8 +350119,8 @@ index = 37518
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z15.4000'
 
@@ -354728,8 +354728,8 @@ index = 38010
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z15.6000'
 
@@ -359337,8 +359337,8 @@ index = 38502
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z15.8000'
 
@@ -363946,8 +363946,8 @@ index = 38994
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z16.0000'
 
@@ -368555,8 +368555,8 @@ index = 39486
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z16.2000'
 
@@ -373099,8 +373099,8 @@ index = 39973
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z16.4000'
 
@@ -377643,8 +377643,8 @@ index = 40460
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z16.6000'
 
@@ -382187,8 +382187,8 @@ index = 40947
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z16.8000'
 
@@ -386731,8 +386731,8 @@ index = 41434
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z17.0000'
 
@@ -391275,8 +391275,8 @@ index = 41921
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z17.2000'
 
@@ -395819,8 +395819,8 @@ index = 42408
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z17.4000'
 
@@ -400363,8 +400363,8 @@ index = 42895
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z17.6000'
 
@@ -404907,8 +404907,8 @@ index = 43382
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z17.8000'
 
@@ -409451,8 +409451,8 @@ index = 43869
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z18.0000'
 
@@ -413995,8 +413995,8 @@ index = 44356
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z18.2000'
 
@@ -418539,8 +418539,8 @@ index = 44843
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z18.4000'
 
@@ -423083,8 +423083,8 @@ index = 45330
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z18.6000'
 
@@ -427627,8 +427627,8 @@ index = 45817
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z18.8000'
 
@@ -432171,8 +432171,8 @@ index = 46304
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z19.0000'
 
@@ -436715,8 +436715,8 @@ index = 46791
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z19.2000'
 
@@ -441259,8 +441259,8 @@ index = 47278
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z19.4000'
 
@@ -445803,8 +445803,8 @@ index = 47765
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z19.6000'
 
@@ -450347,8 +450347,8 @@ index = 48252
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z19.8000'
 
@@ -454891,8 +454891,8 @@ index = 48739
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z20.0000'
 
@@ -459435,8 +459435,8 @@ index = 49226
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z20.2000'
 
@@ -463979,8 +463979,8 @@ index = 49713
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z20.4000'
 
@@ -468523,8 +468523,8 @@ index = 50200
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z20.6000'
 
@@ -473067,8 +473067,8 @@ index = 50687
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z20.8000'
 
@@ -477611,8 +477611,8 @@ index = 51174
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z21.0000'
 
@@ -482155,8 +482155,8 @@ index = 51661
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z21.2000'
 
@@ -486699,8 +486699,8 @@ index = 52148
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z21.4000'
 
@@ -491243,8 +491243,8 @@ index = 52635
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z21.6000'
 
@@ -495787,8 +495787,8 @@ index = 53122
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z21.8000'
 
@@ -500331,8 +500331,8 @@ index = 53609
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z22.0000'
 
@@ -504875,8 +504875,8 @@ index = 54096
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z22.2000'
 
@@ -509419,8 +509419,8 @@ index = 54583
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z22.4000'
 
@@ -513963,8 +513963,8 @@ index = 55070
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z22.6000'
 
@@ -518507,8 +518507,8 @@ index = 55557
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z22.8000'
 
@@ -523051,8 +523051,8 @@ index = 56044
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z23.0000'
 
@@ -527595,8 +527595,8 @@ index = 56531
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z23.2000'
 
@@ -532139,8 +532139,8 @@ index = 57018
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z23.4000'
 
@@ -536683,8 +536683,8 @@ index = 57505
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z23.6000'
 
@@ -541227,8 +541227,8 @@ index = 57992
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z23.8000'
 
@@ -545771,8 +545771,8 @@ index = 58479
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z24.0000'
 
@@ -550315,8 +550315,8 @@ index = 58966
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z24.2000'
 
@@ -554859,8 +554859,8 @@ index = 59453
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z24.4000'
 
@@ -559403,8 +559403,8 @@ index = 59940
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z24.6000'
 
@@ -563947,8 +563947,8 @@ index = 60427
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z24.8000'
 
@@ -568491,8 +568491,8 @@ index = 60914
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z25.0000'
 
@@ -573035,8 +573035,8 @@ index = 61401
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z25.2000'
 
@@ -577579,8 +577579,8 @@ index = 61888
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z25.4000'
 
@@ -582123,8 +582123,8 @@ index = 62375
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z25.6000'
 
@@ -586667,8 +586667,8 @@ index = 62862
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z25.8000'
 
@@ -591211,8 +591211,8 @@ index = 63349
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z26.0000'
 
@@ -595755,8 +595755,8 @@ index = 63836
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z26.2000'
 
@@ -600299,8 +600299,8 @@ index = 64323
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z26.4000'
 
@@ -604843,8 +604843,8 @@ index = 64810
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z26.6000'
 
@@ -609387,8 +609387,8 @@ index = 65297
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z26.8000'
 
@@ -613931,8 +613931,8 @@ index = 65784
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z27.0000'
 
@@ -618475,8 +618475,8 @@ index = 66271
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z27.2000'
 
@@ -623019,8 +623019,8 @@ index = 66758
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z27.4000'
 
@@ -627563,8 +627563,8 @@ index = 67245
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z27.6000'
 
@@ -632107,8 +632107,8 @@ index = 67732
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z27.8000'
 
@@ -636651,8 +636651,8 @@ index = 68219
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z28.0000'
 
@@ -641195,8 +641195,8 @@ index = 68706
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z28.2000'
 
@@ -645739,8 +645739,8 @@ index = 69193
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z28.4000'
 
@@ -650283,8 +650283,8 @@ index = 69680
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z28.6000'
 
@@ -654827,8 +654827,8 @@ index = 70167
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z28.8000'
 
@@ -659371,8 +659371,8 @@ index = 70654
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z29.0000'
 
@@ -663915,8 +663915,8 @@ index = 71141
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z29.2000'
 
@@ -668459,8 +668459,8 @@ index = 71628
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z29.4000'
 
@@ -673003,8 +673003,8 @@ index = 72115
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z29.6000'
 
@@ -677547,8 +677547,8 @@ index = 72602
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z29.8000'
 
@@ -682091,8 +682091,8 @@ index = 73089
 device = 'Motor'
 port = 'COM5'
 actions = [
-	'F, C, I1 M0, R,',
-	'F, C, I1 M-0, R,',
+	'F, C, S1 M5400 I1 M0, R,',
+	'F, C, S1 M5400 I1 M-0, R,',
 ]
 gcode = 'G01 Z30.0000'
 
