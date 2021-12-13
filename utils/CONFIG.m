@@ -66,8 +66,8 @@ function CFG = CONFIG()
     CFG.PRINTBED_VXM = 2;
 
     % Defined VXM zero position in steps
-    CFG.ZERO_X = -1800;
-    CFG.ZERO_Y = 13000;
+    CFG.ZERO_X = -11000;
+    CFG.ZERO_Y = 50000;
     CFG.ZERO_S = -1800;
     CFG.ZERO_P =-50000;
 

@@ -16,7 +16,7 @@
 % The function should return early if gcode file is invalid.
 % After the function is finished parsing the gcode, the results are written to an output file.
 %
-% Output is a .toml file
+% Outputfile is a .toml file
 %
 function compile(inputfile, outputfile)
 
